@@ -1,3 +1,4 @@
+# 中间数据：可由 run_all.py 从 data/ 重建
 work/
 __pycache__/
 *.pyc

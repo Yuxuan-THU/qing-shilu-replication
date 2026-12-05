@@ -1,0 +1,10 @@
+# 复现环境（开发时的版本）
+# python 3.13.5
+pandas>=2.0
+numpy>=1.26
+pyfixest>=0.20
+matplotlib>=3.7
+geopandas>=0.14
+shapely>=2.0
+networkx>=3.0
+lunar-python>=1.3
